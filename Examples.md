@@ -35,9 +35,8 @@ if __name__ == '__main__':
 
 #### Two web servers without DB usage
 
-This is servers.yml part. To see full config example see [this page](https://github.com/idewave/idewavecore/wiki/Config).
-
 ```yaml
+# servers.yml
 ws_echo_server:
   connection:
     host: 127.0.0.1
