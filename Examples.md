@@ -138,6 +138,7 @@ mangos_world_proxy:
   middlewares: !pipe
     - !fn native.network.read
     # here we can add debug middlewares to log input/output
+    - !fn native.network.proxy
     - !fn native.network.write
   proxy:
     host: 127.0.0.1
