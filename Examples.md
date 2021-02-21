@@ -123,3 +123,25 @@ world_server:
         - !fn native.network.write
   db_connection: sqlite
 ```
+
+#### Proxy for MANGOS World Server
+
+```yaml
+mangos_world_proxy:
+  connection:
+    host: 127.0.0.1
+    port: 9876
+    connection_type: tcp
+  options:
+    server_name: Mangos World Proxy
+    is_debug: false
+  middlewares: !pipe
+    - !fn native.network.read
+    # here we can add debug middlewares to log input/output
+    - !fn native.network.write
+  proxy:
+    host: 127.0.0.1
+    port: 8085
+    connection_type: tcp
+
+```
