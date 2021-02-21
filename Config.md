@@ -66,3 +66,5 @@ sample_server:
 `!infinite_loop` is special tag that allow to wrap nested middlewares into infinite (while True) loop. This can be used to create persistent connections. Implicitly wraps middlewares into pipe.
 
 `!router` is special tag that allow to create conditional pipe. To select which pipe should be processed you need to pass `route` key from one of previous middleware. Router can be used to create routed web-page or MMO RPG server with opcodes map and so on.
+
+**Please note!** You can remove optional parts from config.
