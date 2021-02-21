@@ -13,7 +13,7 @@ settings:
       # currently allowed: mysql, postgresql, sqlite
       dialect: sqlite
       # supported drivers:
-      # mysql: mysqldb, pymysql, pyodbc
+      # mysql: mysqlconnector, pymysql, pyodbc
       # postgresql: psycopg2, pg8000, pygresql
       driver: ~
       # to use with sqlite this should be absolute db path
