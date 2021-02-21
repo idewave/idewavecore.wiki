@@ -44,7 +44,7 @@ Currently there two flags: PERSISTENT (prevent Item from remove and this way sam
 
 ### Create your own middleware
 
-Just create `middlewares` dir in root of your project. Next you will need to create file with middlewares inside this dir. To import your middleware within [https://github.com/idewave/idewavecore/wiki/Config](config) you will need to use `!fn` special tag:
+Just create `middlewares` dir in root of your project. Next you will need to create file with middlewares inside this dir. To import your middleware within [config](https://github.com/idewave/idewavecore/wiki/Config) you will need to use `!fn` special tag:
 
 ```yaml
 !fn <your_file_name>.<your_function_name>
