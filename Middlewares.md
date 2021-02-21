@@ -37,3 +37,7 @@ async def sample_middleware(**kwargs):
 
     value_of_key3 = session_storage.get_value('key3')
 ```
+
+Each middleware has access to all storages. When you call `set_items` you will create special Item that will be referenced by `key`. You can modify Item's properties by passing flag. You can combinate flags.
+
+Currently there two flags: PERSISTENT (prevent Item from remove and this way same Item can be accessed by `key` on next request) and FROZEN (Item still can be removed at the end of request but cannot be changed).
