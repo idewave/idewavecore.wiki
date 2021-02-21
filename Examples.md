@@ -33,6 +33,8 @@ if __name__ == '__main__':
 
 ### Config examples
 
+**Please note!** This config examples are incomplete. Probably you will need to add more middlewares there.
+
 #### Two web servers without DB usage
 
 ```yaml
