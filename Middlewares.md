@@ -50,4 +50,4 @@ Just create `middlewares` dir in root of your project. Next you will need to cre
 !fn <your_file_name>.<your_function_name>
 ```
 
-Import path is similar to python format. `middlewares` dir should not be included into path (will be included automatically).
+Import path is similar to python import format (module parts splitted by dot notation). `middlewares` dir should not be included into path (will be included automatically).
