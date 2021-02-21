@@ -33,7 +33,7 @@ if __name__ == '__main__':
 
 ### Config examples
 
-**Please note!** This config examples are incomplete. Probably you will need to add more middlewares there.
+**Please note!** This config examples are incomplete. Probably you will need to add more middlewares there. These are more of conceptual examples.
 
 #### Two web servers without DB usage
 
