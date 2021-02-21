@@ -41,3 +41,13 @@ async def sample_middleware(**kwargs):
 Each middleware has access to all storages. When you call `set_items` you will create special Item that will be referenced by `key`. You can modify Item's properties by passing flag. You can combinate flags.
 
 Currently there two flags: PERSISTENT (prevent Item from remove and this way same Item can be accessed by `key` on next request) and FROZEN (Item still can be removed at the end of request but cannot be changed).
+
+### Create your own middleware
+
+Just create `middlewares` dir in root of your project. Next you will need to create file with middlewares inside this dir. To import your middleware within config you will need to use `!fn` special tag:
+
+```yaml
+!fn <your_file_name>.<your_function_name>
+```
+
+Import path is similar to python format. `middlewares` dir should not be included into path (will be included automatically).
