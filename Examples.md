@@ -70,7 +70,7 @@ routed_server:
 ```
 
 
-#### WoW like Login + World servers
+#### WoW-like Login + World servers
 
 ```yaml
 # servers.yml
